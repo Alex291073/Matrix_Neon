@@ -1,0 +1,19 @@
+/* Remove as barras de rolagem e zera as margens */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Define o fundo preto e ocupa a tela inteira */
+body {
+    background-color: #000;
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Garante que o canvas ocupe todo o espaço disponível */
+canvas {
+    display: block;
+}
